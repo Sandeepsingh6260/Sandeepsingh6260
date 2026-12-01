@@ -1,24 +1,168 @@
-# 💫 About Me:
-🔭 I’m currently working on Worksphere, a live full-stack employee workplace platform with real-time chat, leave management, mail and announcements, built with Spring Boot, React.js and WebSocket at Dollop Infotech.<br><br>👯 I’m looking to collaborate on open-source Java full-stack projects, especially Spring Boot + React apps with secure REST APIs and real-time features.<br><br>🤝 I’m looking for help with scaling backends using Redis caching, Kafka event-driven pipelines, microservices and Docker/AWS deployments.<br><br>🌱 I’m currently learning Apache Kafka, Redis, microservices architecture, Docker, GitHub Actions (CI/CD) and AWS (EC2).<br><br>💬 Ask me about Spring Boot, Spring Security and JWT, REST API design, WebSocket real-time chat, Hibernate/JPA with MySQL/PostgreSQL, and React.js.<br><br>⚡ Fun fact I started with IoT and PLC, and built an Arduino-based touchless switch before moving into Java full-stack. Now I ship production apps used daily by real employees.
+<!-- ═══════════════ HEADER ═══════════════ -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=230&section=header&text=Sandeep%20Singh&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Java%20Full-Stack%20Developer%20%7C%20Spring%20Boot%20%2B%20React&descSize=18&descAlignY=58" width="100%" alt="header"/>
 
+<div align="center">
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/sandeep-singh-a29314260) [![Codepen](https://img.shields.io/badge/Codepen-000000?logo=codepen&logoColor=white)](https://codepen.io/https://sandeepsingh-portfolio.vercel.app) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sandeep9singroul@gmail.com) 
+<a href="https://github.com/Sandeepsingh6260">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=900&color=00F7FF&center=true&vCenter=true&width=760&height=60&lines=%F0%9F%91%8B+Hi%2C+I'm+Sandeep+Singh;%E2%98%95+Java+Full-Stack+Developer;%F0%9F%9A%80+Building+Worksphere+%E2%80%94+used+daily+by+real+employees;%E2%9A%A1+Spring+Boot+%7C+React+%7C+WebSocket;%F0%9F%93%A8+Learning+Kafka+%7C+Redis+%7C+Microservices+%7C+AWS" alt="Typing SVG" />
+</a>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-000?style=for-the-badge&logo=apachekafka) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![RabbitMQ](https://img.shields.io/badge/rabbitmq-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=for-the-badge&logo=apache-tomcat&logoColor=black) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=Hibernate&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Context-API](https://img.shields.io/badge/Context--Api-000000?style=for-the-badge&logo=react) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Sandeepsingh6260&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Sandeepsingh6260&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Sandeepsingh6260&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<br/>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Sandeepsingh6260&theme=radical&no-frame=false&no-bg=false&margin-w=4)
+![Profile Views](https://komarev.com/ghpvc/?username=Sandeepsingh6260&label=Profile%20Views&color=0e75b6&style=for-the-badge)
+![Followers](https://img.shields.io/github/followers/Sandeepsingh6260?style=for-the-badge&logo=github&color=8957e5)
+![Stars](https://img.shields.io/github/stars/Sandeepsingh6260?style=for-the-badge&logo=github&color=f0b429)
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
+<br/>
+
+<a href="https://www.linkedin.com/in/sandeep-singh-a29314260"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://sandeepsingh-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="mailto:sandeep9singroul@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+
+</div>
 
 ---
-[![](https://komarev.com/ghpvc/?username=Sandeepsingh6260&icon=0&color=0)](https://visitcount.itsvg.in)
+
+## 💫 About Me
+
+<img align="right" width="380" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="coding"/>
+
+- 🔭 Working on **Worksphere** at **Dollop Infotech**: a live full-stack employee workplace platform with real-time chat, leave management, mail and announcements
+- 🧰 Built with **Spring Boot, React.js and WebSocket**
+- 👯 Looking to collaborate on **open-source Java full-stack projects** (Spring Boot + React, secure REST APIs, real-time features)
+- 🤝 Looking for help with **Redis caching, Kafka event-driven pipelines, microservices and Docker/AWS deployments**
+- 🌱 Currently learning **Apache Kafka, Redis, Microservices, Docker, GitHub Actions (CI/CD) and AWS EC2**
+- 💬 Ask me about **Spring Boot, Spring Security + JWT, REST API design, WebSocket chat, Hibernate/JPA (MySQL/PostgreSQL), React.js**
+- ⚡ **Fun fact:** I started with **IoT and PLC** and built an Arduino-based touchless switch before moving into Java full-stack. Now I ship production apps used daily by real employees.
+
+<br clear="right"/>
+
+---
+
+## 🚀 Featured Project: Worksphere
+
+> A production workplace platform: chat, leaves, mail and announcements in one place.
+
+| 💬 Real-time Chat | 🏖️ Leave Management | 📧 Mail | 📢 Announcements |
+|:---:|:---:|:---:|:---:|
+| WebSocket (STOMP) | Apply / Approve / Track | Internal mail system | Company-wide broadcast |
+
+<details>
+<summary><b>🏗️ Click to view architecture</b></summary>
+
+```mermaid
+flowchart LR
+    U([👤 Employee]) --> R[⚛️ React.js Client]
+    R -- REST + JWT --> S[🍃 Spring Boot API]
+    R <-. WebSocket .-> W[🔌 WebSocket Server]
+    S --> SEC{{🔐 Spring Security}}
+    S --> DB[(🗄️ MySQL / PostgreSQL)]
+    W --> DB
+    S -. planned .-> C[(⚡ Redis Cache)]
+    S -. planned .-> K[[📨 Kafka Events]]
+```
+
+</details>
+
+---
+
+## 💻 Tech Stack
+
+<div align="center">
+
+**Languages**<br/>
+<img src="https://skillicons.dev/icons?i=java,c,js,html,css,sass,py" /><br/><br/>
+**Backend**<br/>
+<img src="https://skillicons.dev/icons?i=spring,hibernate,fastapi,tomcat,nginx" /><br/><br/>
+**Frontend**<br/>
+<img src="https://skillicons.dev/icons?i=react,html,css,sass,figma" /><br/><br/>
+**Databases & Messaging**<br/>
+<img src="https://skillicons.dev/icons?i=mysql,postgres,redis,kafka,rabbitmq,supabase" /><br/><br/>
+**DevOps & Cloud**<br/>
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,azure,gcp,jenkins,githubactions,vercel,cloudflare" /><br/><br/>
+**Tools**<br/>
+<img src="https://skillicons.dev/icons?i=git,github,postman,jira" />
+
+<br/>
+
+![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens)
+![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101)
+![React Query](https://img.shields.io/badge/React%20Query-FF4154?style=for-the-badge&logo=react-query&logoColor=white)
+![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
+![React Native](https://img.shields.io/badge/React%20Native-20232a?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Context API](https://img.shields.io/badge/Context%20API-000000?style=for-the-badge&logo=react)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white)
+
+</div>
+
+---
+
+## 🎯 Learning Roadmap
+
+| Technology | Progress |
+|:--|:--|
+| Apache Kafka | ![](https://geps.dev/progress/55?dangerColor=ff5555&warningColor=f0b429&successColor=2ecc71) |
+| Redis Caching | ![](https://geps.dev/progress/60?dangerColor=ff5555&warningColor=f0b429&successColor=2ecc71) |
+| Microservices | ![](https://geps.dev/progress/50?dangerColor=ff5555&warningColor=f0b429&successColor=2ecc71) |
+| Docker | ![](https://geps.dev/progress/65?dangerColor=ff5555&warningColor=f0b429&successColor=2ecc71) |
+| GitHub Actions (CI/CD) | ![](https://geps.dev/progress/55?dangerColor=ff5555&warningColor=f0b429&successColor=2ecc71) |
+| AWS (EC2) | ![](https://geps.dev/progress/45?dangerColor=ff5555&warningColor=f0b429&successColor=2ecc71) |
+
+> 💡 Progress bars apni marzi se edit kar lena: URL mein `/55` ko apne percentage se badal do.
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.shion.dev/api?username=Sandeepsingh6260&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
+<img height="180" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Sandeepsingh6260&theme=tokyonight&hide_border=true&layout=compact&langs_count=8" />
+
+<img src="https://streak-stats.demolab.com/?user=Sandeepsingh6260&theme=tokyonight&hide_border=true" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sandeepsingh6260&theme=react-dark&hide_border=true&area=true&custom_title=Contribution%20Graph" width="95%" />
+
+</div>
+
+### 🏆 Trophies
+
+<div align="center">
+<img src="https://github-profile-trophy.vercel.app/?username=Sandeepsingh6260&theme=onedark&no-frame=true&no-bg=true&margin-w=12&row=1&column=7" />
+</div>
+
+---
+
+## 🐍 Contribution Snake
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sandeepsingh6260/Sandeepsingh6260/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sandeepsingh6260/Sandeepsingh6260/output/github-snake.svg" />
+  <img alt="snake eating my contributions" src="https://raw.githubusercontent.com/Sandeepsingh6260/Sandeepsingh6260/output/github-snake.svg" />
+</picture>
+</div>
+
+---
+
+## 💬 Ask Me About
+
+<div align="center">
+
+`Spring Boot` · `Spring Security & JWT` · `REST API Design` · `WebSocket Real-time Chat` · `Hibernate / JPA` · `MySQL / PostgreSQL` · `React.js`
+
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=4000&pause=1000&color=F7B93E&center=true&vCenter=true&width=600&lines=Open+to+open-source+collaboration+%F0%9F%8C%8D;Let's+build+something+scalable+%F0%9F%9A%80" alt="footer typing" />
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%" alt="footer"/>
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
