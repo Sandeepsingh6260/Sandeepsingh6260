@@ -121,14 +121,16 @@ flowchart LR
 
 <img src="https://streak-stats.demolab.com/?user=Sandeepsingh6260&theme=tokyonight&hide_border=true" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sandeepsingh6260&theme=react-dark&hide_border=true&area=true&custom_title=Contribution%20Graph" width="95%" />
-
 </div>
 
-### 🏆 Trophies
+### 🏅 Quick Numbers
 
 <div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=Sandeepsingh6260&theme=onedark&no-frame=true&no-bg=true&margin-w=12&row=1&column=7" />
+
+![Followers](https://img.shields.io/github/followers/Sandeepsingh6260?style=for-the-badge&logo=github&color=8957e5)
+![Last Commit](https://img.shields.io/github/last-commit/Sandeepsingh6260/Sandeepsingh6260?style=for-the-badge&logo=git&color=0e75b6)
+![Open Source](https://img.shields.io/badge/Open%20Source-Collaboration%20Ready-2ecc71?style=for-the-badge)
+
 </div>
 
 ---
@@ -137,9 +139,9 @@ flowchart LR
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sandeepsingh6260/Sandeepsingh6260/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sandeepsingh6260/Sandeepsingh6260/output/github-snake.svg" />
-  <img alt="snake eating my contributions" src="https://raw.githubusercontent.com/Sandeepsingh6260/Sandeepsingh6260/output/github-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sandeepsingh6260/Sandeepsingh6260/output/github-snake-dark.svg?v=2" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sandeepsingh6260/Sandeepsingh6260/output/github-snake.svg?v=2" />
+  <img alt="snake eating my contributions" src="https://raw.githubusercontent.com/Sandeepsingh6260/Sandeepsingh6260/output/github-snake.svg?v=2" />
 </picture>
 </div>
 
